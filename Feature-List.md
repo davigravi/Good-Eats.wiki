@@ -30,4 +30,4 @@ Good Eats is website that connects foodies to their favorite restaurants.
 * logged in user can delete an old review
 
 ## 7.Bonus Features
-* Search Bar (users can search restaurants)
+* Search Bar 
