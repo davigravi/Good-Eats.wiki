@@ -18,7 +18,7 @@ Good Eats is website that connects foodies to their favorite restaurants.
 ## 4. My Restaurants 
 * User can view restaurants they have visited or want to visit
 * User can create their own list of restaurants (based off city, type of food, favorites, etc.)
-* User can edit(add or delete) restaurants on different lists
+* User can edit (add or delete) restaurants on different lists
 
 ## 5. Status of Restaurant (visited/unvisited)
 * User can update status of restaurant
