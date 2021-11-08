@@ -9,9 +9,10 @@ Good Eats is website that connects foodies to their favorite restaurants.
 ## 2. Hosting on Heroku
 
 ## 3. Restaurants
+* shows user a list of recommended restaurants
 * logged in users can click on restaurants and mark if they want to visit or have visited
 * all users can view top rated restaurants
-* shows user a list of recommended restaurants
+
 
 ## 4.My Restaurants 
 * shows logged in users restaurants they want to visit or have visited
