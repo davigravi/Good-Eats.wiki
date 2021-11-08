@@ -15,15 +15,16 @@ Good Eats is website that connects foodies to their favorite restaurants.
 * All users can view top rated restaurants
 
 
-## 4. My Restaurants 
-* User can view restaurants they have visited or want to visit
+## 4. My Restaurants (visited/want-to-visit/reserved)
+* User can view restaurants they have visited/want-to-visit/reserved
 * User can create their own list of restaurants (based off city, type of food, favorites, etc.)
 * User can edit (add or delete) restaurants on different lists
 
-## 5. Status of Restaurant (visited/unvisited)
-* User can update status of restaurant
-* User can create 
-* User can delete
+## 5. Status of Restaurant 
+* User can view status of restaurant and lists that it's apart of
+* User can mark restaurant as visited/want-to-visit/reserved and/or add to a list
+* User can update status and/or list of restaurant
+* User can delete status and/or list of restaurant
 
 ## 6. Restaurant Reviews
 * Everyone can view restaurant reviews
