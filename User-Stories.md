@@ -2,7 +2,7 @@
 
 ## Sign Up
  As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-* > When I'm on the /signup page:
+When I'm on the /signup page:
 I would like to be able to enter my email, username and preferred password on a clearly laid out form.
 I would like the website to log me in upon successful completion of the sign-up form, so that I can seamlessly access the site's functionality
 When I enter invalid data on the sign-up form:
@@ -29,9 +29,9 @@ I can log out of my account and be redirected to the Home page displaying popula
 ## Restaurant Feed
 ### Viewing Restaurants
 As a logged in user
-When I'm on the /restaurant-feed page:
-I want to be able to view restaurants that mutual friends have reviewed/visited/want-to-visit/reserved, 
-so that I can see what restaurants my friends have interacted with.
+* > When I'm on the /restaurant-feed page:
+* > > I want to be able to view restaurants that mutual friends have reviewed/visited/want-to-visit/reserved, 
+* > > so that I can see what restaurants my friends have interacted with.
 
 As a logged out user
 When I'm on the / page:
