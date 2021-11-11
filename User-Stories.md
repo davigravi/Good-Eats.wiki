@@ -28,14 +28,27 @@ I can log out of my account and be redirected to the Home page displaying popula
 
 ## Restaurant Feed
 ### Viewing Restaurants
-As a logged in user, I want to be able to view restaurants that mutual friends have reviewed/visited/want-to-visit/reserved, so that I can see what restaurants my friends have interacted with.
-As a logged out user, I want to be able to view highly rated restaurants in my area, so that I can choose somewhere to eat. 
+As a logged in user
+When I'm on the /restaurant-feed page:
+I want to be able to view restaurants that mutual friends have reviewed/visited/want-to-visit/reserved, 
+so that I can see what restaurants my friends have interacted with.
+
+As a logged out user
+When I'm on the / page:
+I want to be able to view highly rated restaurants in my area, so that I can choose somewhere to eat. 
+
 ### Creating Restaurants
-As a logged in user, I want to be able to add a restaurant from my Restaurant Feed to My Restaurants, so that I can save that restaurant and have access to it another time.
+As a logged in user
+When I'm on the /restaurant-feed page:
+ I want to be able to add a restaurant from my Restaurant Feed to My Restaurants, so that I can save that restaurant and have access to it another time.
 ### Updating Restaurants
-As a logged in user, I want to be able to edit the list of any restaurant I've added that is in My Feed, so that I can update my list according to my preferences. 
+As a logged in user
+When I'm on the /restaurant-feed page:
+ I want to be able to edit the list of any restaurant I've added that is in My Feed, so that I can update my list according to my preferences. 
 ### Deleting Restaurants
-As a logged in user, I want to be able to delete any restaurant from  my list, so that I can update my list according to my preferences. 
+As a logged in user
+When I'm on the /restaurant-feed page:
+I want to be able to delete any restaurant from  my list, so that I can update my list according to my preferences. 
 
 
 
