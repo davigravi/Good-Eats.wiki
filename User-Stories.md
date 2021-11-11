@@ -27,14 +27,14 @@ I can log out of my account and be redirected to the Home page displaying popula
 
 
 ## Restaurant Feed
-### Viewing Restaurant Feed
+### Viewing Restaurants
 As a logged in user, I want to be able to view restaurants that mutual friends have reviewed/visited/want-to-visit/reserved, so that I can see what restaurants my friends have interacted with.
 As a logged out user, I want to be able to view highly rated restaurants in my area, so that I can choose somewhere to eat. 
-### Creating Restaurant Feed
+### Creating Restaurants
 As a logged in user, I want to be able to add a restaurant from my Restaurant Feed to My Restaurants, so that I can save that restaurant and have access to it another time.
-### Updating Restaurant Feed
+### Updating Restaurants
 As a logged in user, I want to be able to edit the list of any restaurant I've added that is in My Feed, so that I can update my list according to my preferences. 
-### Deleting Restaurant Feed
+### Deleting Restaurants
 As a logged in user, I want to be able to delete any restaurant from  my list, so that I can update my list according to my preferences. 
 
 
@@ -51,10 +51,26 @@ As a logged in user, I want to be able to delete a list of restaurants, so that 
 
 
 
-## Status of Restaurants
-### Viewing Status of Restaurants
-As a logged in user, I want to be able to view the status of a restaurant, so that I can see the status of the restaurant.
-As a logged in user, 
+## Restaurant Status
+### Viewing Restaurant Status
+As a logged in user, I want to be able to view the status of a restaurant, so that I can see its status.
+As a logged in user, I want to able to update the status of a restaurant, so that I can change its status.
+### Creating Restaurant Status
+As a logged in user, I want to be able to create a status for a restaurant, so that I can see it in My Restaurants.
+### Updating Restaurant Status
+As a logged in user, I want to able to update the status of a restaurant, so that I can change its status.
+### Deleting Restaurant Status
+As a logged in user, I want to be able to delete the status for a restaurant, so that I can remove it from My Restaurants.
+
+## Restaurant Reviews
+### Viewing Restaurant Reviews
+As a logged in user, I want to be able to read a review of a restaurant, so that I can decide whether I would like to go there. 
+### Creating Restaurant Reviews
+As a logged in user, I want to be able to post a review for a restaurant, so that other users can see my review. 
+### Updating Restaurant Reviews
+As a logged in user, I want to be able to update my review for a restaurant, so that it will be up to date.
+### Deleting Restaurant Reviews
+As a logged in user, I want to be able to delete my review for a restaurant, so that it will no longer be visible on anyone's feed.
 
 
 
