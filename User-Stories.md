@@ -30,8 +30,8 @@ I can log out of my account and be redirected to the Home page displaying popula
 ### Viewing Restaurants
 As a logged in user
 * > When I'm on the /restaurant-feed page:
-* > > I want to be able to view restaurants that mutual friends have reviewed/visited/want-to-visit/reserved, 
-* > > so that I can see what restaurants my friends have interacted with.
+**   I want to be able to view restaurants that mutual friends have reviewed/visited/want-to-visit/reserved, 
+**   so that I can see what restaurants my friends have interacted with.
 
 As a logged out user
 When I'm on the / page:
