@@ -54,6 +54,7 @@
 
 * `restaurantTypeId` references `Restaurant Types` table
 * `locationId` references `Locations` table
+* `likes` default value is 0
 
 ## Locations
 
