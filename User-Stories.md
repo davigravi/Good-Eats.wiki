@@ -37,7 +37,7 @@
 ## Create GoodEats
 * As a logged-in user, I want to be able to add a restaurant to My Restaurants.
   * When I'm on the `/restaurant-feed`, `/restaurants/:id` page
-    * I can mark a restaurant as want-to-visit/reserved/visited and/or liked/disliked.
+    * I can mark a restaurant as want-to-visit/reserved/visited and/or like/dislike.
     * I can add a restaurant to one of my saved lists
       * So that I can keep track of restaurants I'm interested in and share those with my friends.
 
@@ -69,14 +69,14 @@
 
 * As a logged-in user, I want to be able to see the lists of restaurants I've interacted with.
   * When I'm on the `/my-restaurants` page
-    * I can see a full list of restaurants organized by status (visited, want-to-visit, reserved, liked, disliked) or category
+    * I can see a full list of restaurants organized by status (visited, want-to-visit, reserved, like, dislike) or category
       * So that I can make plans to visit restaurants in want-to-visit
       * So that I can make updates to restaurant statuses or categories as necessary
 
 ## Update GoodEats
 * As a logged-in user, I want to be able to update the status of a restaurant I've interacted with.
   * When I'm on the `/restaurants/:id` page or encounter that restaurant in my feed or MyRestaurants
-    * I can update the status between want-to-visit/reserved/visited and/or liked/disliked
+    * I can update the status between want-to-visit/reserved/visited and/or like/dislike
       * So that I can accurately reflect which restaurants I've visited and keep track of them.
 
 * As a logged-in user, I want to be able to update restaurant reviews that I've written.
