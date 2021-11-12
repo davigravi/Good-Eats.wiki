@@ -48,6 +48,7 @@
 | description      | text      | not null              |
 | restaurantTypeId | integer   | foreign key, not null |
 | locationId       | integer   | foreign key, not null |
+| likes            | integer   | not null              |
 | createdAt        | datetime  | not null              |
 | updatedAt        | datetime  | not null              |
 
