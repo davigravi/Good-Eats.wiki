@@ -51,8 +51,8 @@
 | createdAt        | datetime  | not null              |
 | updatedAt        | datetime  | not null              |
 
-* `restaurantTypeId` references restaurantTypes table
-* `locationId` references Locations table
+* `restaurantTypeId` references `Restaurant Types` table
+* `locationId` references `Locations` table
 
 ## Locations
 
@@ -63,7 +63,7 @@
 | createdAt   | datetime  | not null              |
 | updatedAt   | datetime  | not null              |
 
-## restaurantTypes
+## Restaurant Types
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -79,8 +79,8 @@
 | id           | integer   | primary key, not null |
 | content      | text      | not null              |
 | rating       | integer   | not null              |
-| restaurantId | integer   | not null, foreign key |
-| userId       | integer   | not null, foreign key |
+| restaurantId | integer   | foreign key, not null |
+| userId       | integer   | foreign key, not null |
 | createdAt    | datetime  | not null              |
 | updatedAt    | datetime  | not null              |
 
