@@ -49,12 +49,14 @@
 | restaurantTypeId | integer   | foreign key, not null |
 | locationId       | integer   | foreign key, not null |
 | likes            | integer   | not null              |
+| dislikes         | integer   | not null              |
 | createdAt        | datetime  | not null              |
 | updatedAt        | datetime  | not null              |
 
 * `restaurantTypeId` references `Restaurant Types` table
 * `locationId` references `Locations` table
 * `likes` default value is 0
+* `dislikes` default value is 0
 
 ## Locations
 
