@@ -5,3 +5,5 @@ Good Eats, a Goodreads clone, is a social media application that allows users to
 # [User Stories](https://github.com/davigravi/Good-Eats/wiki/User-Stories)
 
 # [Database Schema](https://github.com/davigravi/Good-Eats/wiki/Database-Schema)
+
+# [API Documentation](https://github.com/davigravi/Good-Eats/wiki/API-Documentation)
