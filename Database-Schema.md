@@ -7,11 +7,11 @@
 | id             | integer   | primary key, not null |
 | username       | string    | not null, unique      |
 | email          | string    | not null, unique      |
-| hashedPassword | string    | not null, unique      |
+| hashedPassword | string    | not null              |
 | firstName      | string    | not null              |
 | lastName       | string    | not null              |
-| createdAt     | datetime  | not null              |
-| updatedAt     | datetime  | not null              |
+| createdAt      | datetime  | not null              |
+| updatedAt      | datetime  | not null              |
 
 ## Lists
 
@@ -48,15 +48,11 @@
 | description      | text      | not null              |
 | restaurantTypeId | integer   | foreign key, not null |
 | locationId       | integer   | foreign key, not null |
-| likes            | integer   | not null              |
-| dislikes         | integer   | not null              |
 | createdAt        | datetime  | not null              |
 | updatedAt        | datetime  | not null              |
 
 * `restaurantTypeId` references `Restaurant Types` table
 * `locationId` references `Locations` table
-* `likes` default value is 0
-* `dislikes` default value is 0
 
 ## Locations
 
